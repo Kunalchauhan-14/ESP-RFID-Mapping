@@ -29,7 +29,7 @@ void Blink(int pin, int duration) {
 
 void setup() {
   Serial.begin(115200);
-  delay(1000);  // ✅ Allow BLE to initialize
+  delay(1000);  //  Allow BLE to initialize
 
   // LED Pins
   pinMode(PinReady, OUTPUT);
@@ -82,3 +82,4 @@ void loop() {
     delay(1000);
   }
 }
+
